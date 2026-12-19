@@ -338,8 +338,7 @@ h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppe
       <div class="tbody">
         <div class="w"><small>Para</small><b id="tp">Patri</b></div>
         <div class="w"><small>Partido</small><b id="tg"></b></div>
-        <div><small>Fecha</small><b id="tf"></b></div>
-        <div><small>Entradas</small><b id="ten"></b></div>
+        <div class="w"><small>Fecha</small><b id="tf"></b></div>
         <div class="w"><small>Lugar</small><b id="tl"></b></div>
         <p class="tmsg" id="tmsg"></p>
         <p class="tsig" id="tsig" hidden></p>
@@ -366,7 +365,6 @@ const CONFIG={
   partido:'El que tú elijas',
   fecha:'Cuando tú quieras',
   lugar:'Donde se juegue ese partido',
-  entradas:'2',
   mensaje:'Has ganado los tres cuartos y has abierto el pabellón. Este vale es tuyo: elige el partido que quieras y yo me encargo de las entradas.'
 };
 /* ============================ */
@@ -1328,7 +1326,6 @@ function prizeEnter(){
   $('tp').textContent=CONFIG.nombre||'La campeona de esta gincana';
   $('tg').textContent=CONFIG.partido;$('tf').textContent=CONFIG.fecha;$('tl').textContent=CONFIG.lugar;
   $('tmsg').textContent=CONFIG.mensaje;$('tsig').textContent=CONFIG.firma;$('tsig').hidden=!CONFIG.firma;
-  $('ten').textContent=CONFIG.entradas;
   $('fpts').textContent=total();$('ftime').textContent=fmt((S.tEnd||Date.now())-(S.t0||Date.now()));
   const code='PB-'+String(total()).padStart(3,'0')+'-'+season().replace('-','');
   $('tcode').textContent=code;
