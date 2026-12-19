@@ -1,0 +1,14 @@
+Créditos
+
+- Jugadora: personaje realista generado con Ara 3D Gen (paquete npm ara3d, licencia MIT) a partir de
+  los recursos de MakeHuman (http://www.makehumancommunity.org): cuerpo, piel, pelo y ropa en dominio
+  público (CC0 1.0, liberados en 2020 por Data Collection AB, Joel Palmius y Jonas Hauquier).
+  Animaciones incluidas en Ara 3D Gen; parte de ellas derivan de la base de datos de captura de
+  movimiento de CMU (mocap.cs.cmu.edu; creada con financiación de NSF EIA-0196217).
+  Optimizado para la web (texturas recomprimidas, expresión con sonrisa fijada) y recoloreado en la página.
+- Defensores: modelo "Animated Human" de Quaternius (https://quaternius.com),
+  dominio público (Creative Commons Zero, CC0 1.0).
+  Copia obtenida del paquete @netforge/asset-library-files (CC0), descomprimida con glTF-Transform.
+- Motor 3D: three.js (https://threejs.org), licencia MIT, cargado desde cdn.jsdelivr.net.
+- Ciudad, pabellón, pistas, canastas, texturas y sonidos: hechos a mano para esta página.
+- Tipografías: Anton, Barlow, Barlow Condensed y Permanent Marker, de Google Fonts (SIL Open Font License).
